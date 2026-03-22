@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+logs/
+reports/
+analyzed_data/
+mir/
+java_output/
+rust_output/target/
+translated_codes/
+.env
